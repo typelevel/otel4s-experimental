@@ -30,7 +30,7 @@ val Versions = new {
   val Scala3          = "3.3.8"
   val Otel4s          = "1.2.0"
   val Otel4sSdk       = "0.19.3"
-  val Munit           = "1.3.6"
+  val Munit           = "1.3.7"
   val MUnitScalaCheck = "1.3.1"
   val MUnitCatsEffect = "2.2.1"
 }
